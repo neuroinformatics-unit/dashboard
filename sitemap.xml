@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://dashboard.neuroinformatics.dev/atlas-usage.html</loc>
-    <lastmod>2026-12-15T06:29:44.055Z</lastmod>
+    <loc>https://dashboard.neuroinformatics.dev/index.html</loc>
+    <lastmod>2026-12-16T06:21:38.702Z</lastmod>
   </url>
   <url>
     <loc>https://dashboard.neuroinformatics.dev/about.html</loc>
-    <lastmod>2026-12-15T06:29:44.055Z</lastmod>
+    <lastmod>2026-12-16T06:21:38.701Z</lastmod>
   </url>
   <url>
-    <loc>https://dashboard.neuroinformatics.dev/index.html</loc>
-    <lastmod>2026-12-15T06:29:44.056Z</lastmod>
+    <loc>https://dashboard.neuroinformatics.dev/atlas-usage.html</loc>
+    <lastmod>2026-12-16T06:21:38.701Z</lastmod>
   </url>
 </urlset>
