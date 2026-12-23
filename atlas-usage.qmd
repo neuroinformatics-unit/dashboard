@@ -498,6 +498,11 @@ if has_data:
 
 ## Explore interactively
 
+*Total requests* counts any successful HTTP GET request for any atlas
+component. *Total atlas downloads* counts only fetches of an atlas's
+`manifest.json`, which in theory happens once on initial installation of an
+atlas (see [About](about.qmd#atlas-usage-metrics-and-definitions) for details).
+
 ```{python}
 # | label: explorer
 if has_data:
